@@ -38,12 +38,27 @@ export default function About() {
                     <h3 className="text-2xl font-semibold">Education</h3>
                   </div>
                   <div className="space-y-2">
-                    <h4 className="text-lg font-medium">B.E. in Computer Science & Engineering</h4>
+                    <h4 className="text-lg font-medium">
+                      B.E. in Computer Science & Engineering
+                    </h4>
                     <p className="text-muted-foreground">Jadavpur University</p>
                     <p className="text-muted-foreground">2022 – 2026</p>
                     <div className="flex items-center mt-3">
                       <Award className="h-5 w-5 text-yellow-500 mr-2" />
-                      <span className="font-medium">CGPA: 7.76 (till 5th semester)</span>
+                      <span className="font-medium">
+                        CGPA: 7.76 (till 5th semester)
+                      </span>
+                    </div>
+                    <h4 className="text-lg font-medium">
+                      Senior Secondary School (CBSE)
+                    </h4>
+                    <p className="text-muted-foreground">DAV Public School, Dhori</p>
+                    <p className="text-muted-foreground">2020 – 2022</p>
+                    <div className="flex items-center mt-3">
+                      <Award className="h-5 w-5 text-yellow-500 mr-2" />
+                      <span className="font-medium">
+                        Percentage: 95.40%
+                      </span>
                     </div>
                   </div>
                 </CardContent>
@@ -60,11 +75,14 @@ export default function About() {
                 <CardContent className="p-6">
                   <h3 className="text-2xl font-semibold mb-4">My Journey</h3>
                   <p className="text-muted-foreground leading-relaxed">
-                    I am passionate about software engineering and problem-solving. My journey in computer science has
-                    been driven by curiosity and a constant desire to learn new technologies. I enjoy tackling complex
-                    problems and building solutions that make a difference. Whether it's developing full-stack
-                    applications or solving algorithmic challenges, I approach each project with enthusiasm and
-                    dedication to continuous improvement.
+                    I am passionate about software engineering and
+                    problem-solving. My journey in computer science has been
+                    driven by curiosity and a constant desire to learn new
+                    technologies. I enjoy tackling complex problems and building
+                    solutions that make a difference. Whether it's developing
+                    full-stack applications or solving algorithmic challenges, I
+                    approach each project with enthusiasm and dedication to
+                    continuous improvement.
                   </p>
                 </CardContent>
               </Card>
@@ -73,5 +91,5 @@ export default function About() {
         </div>
       </div>
     </section>
-  )
+  );
 }
